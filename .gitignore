@@ -1,0 +1,6 @@
+secret.env
+state.json
+relay.log
+relay.log.old
+__pycache__/
+roster.json

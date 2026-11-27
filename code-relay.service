@@ -1,0 +1,11 @@
+[Unit]
+Description=Claim-first streaming code relay
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/code-relay/relay.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
